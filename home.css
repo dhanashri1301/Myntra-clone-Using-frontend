@@ -1,0 +1,159 @@
+/* *{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+} */
+nav{
+    display:flex;
+    /* position: fixed; */
+    justify-content:space-evenly;
+    font-family: whitney,system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+ .navbar a{
+    font-weight: bold;
+    margin-top: 30px;
+  text-decoration: none;
+  color: black;
+  
+  
+} 
+.navbar img{
+    margin-top: 20px;
+    height:60px;
+    width: 80px;
+}
+.navbar input{
+  width:500px;
+  height:40px;
+  border: none;
+  padding : 20px;
+  box-shadow: 0 0 20px gray;
+  margin-top: 20px;
+  font-size: 17px;
+}
+input:hover{
+    border-color:grey ;
+}
+
+.carosal {
+    height:100% ;
+    min-width:100%;
+    margin-top: 30px;
+    margin: 2.5%;
+    width: 98vw;
+    display:flex;
+    overflow:auto;
+   
+}
+.carosal img{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width:99vw ;
+    height:53%;
+}
+.headline p{
+    margin: 40px 40px 40px 40px;
+    letter-spacing: 10px;
+    color: rgb(33, 33, 68);
+    margin-left: 40px;
+    margin-top: 90px;
+    font-size: larger;
+    font-weight: bolder;
+} */
+article{
+    height: 50vh;
+    width: 99vw;
+    margin-top: 150px;
+}
+article main{
+    display:flex;
+    flex-wrap:wrap;
+    width: 98vw;
+   
+}
+.flexbox img{
+    height:49vh;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    
+   
+}
+section{
+    height: 50vh;
+    width: 100vw;
+    margin-top: 15px;
+    margin-right: 100px;
+}
+section main{
+    width: 99vw;
+    height:100% ;
+    overflow:auto;
+    display:flex;
+    margin-top: 30px;
+    margin: 2.5%;
+}
+
+.carosal3 img {
+     height:49vh;
+    width:1200px; 
+}
+
+.carosal4 img{
+     height: 80%;
+     width:80%; 
+     margin-top: 40px;
+     display: flex;
+     align-items: center;
+    
+}
+.flexwrap main{
+
+    display:flex;
+    flex-wrap:wrap;
+    width:100vw;
+    height: 100%;
+    gap:9px;
+    justify-content: center;
+    
+}
+.flexwrap img{
+    height:30%;
+    width:15%;
+    box-shadow: 1px 2px 1px 0px gray;
+    margin:0.6%;
+    
+ } 
+footer{
+    /* background-color: aquamarine; */
+    width: 99vw;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ footer main{
+    /* background-color: blueviolet; */
+    height:75vh ;
+    width: 70vw;
+    display:flex;
+ }
+.foot div{
+    /* background-color: chocolate;  */
+    width:19vw;
+    height:50vh ;
+    /* border: 1px solid red; */
+}
+div img{
+    width:110px;
+}
+.logo img{
+    width: 30px;
+    margin: 5px;
+}
+.new img{
+    width: 40px;
+   
+}
+    
